@@ -1,0 +1,12 @@
+{
+  "name": "tp-github-actions",
+  "version": "1.0.0",
+  "description": "TP initiation CI/CD avec GitHub Actions",
+  "main": "src/math.js",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/math.js && node --check test/math.test.js"
+  },
+  "keywords": ["ci", "cd", "github-actions"],
+  "license": "MIT"
+}
